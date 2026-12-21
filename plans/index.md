@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Just My Socks 套餐怎么选（2026）：LA、香港、东京、伦敦全套餐对比"
+title: "Just My Socks 套餐怎么选（2027）：LA、香港、东京、伦敦全套餐对比"
 description: "Just My Socks 十几个套餐其实只有三个变量：机房、流量、设备数。这篇把主流套餐的价格和适用人群摆在一张表里，算清 500GB 到底够用多久，并告诉你哪些贵套餐多数人根本用不上。"
 lang: zh-CN
 ---

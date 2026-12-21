@@ -29,6 +29,8 @@ jobs:
           python-version: '3.11'
 
       - name: Run SEO Freshness and Connectivity Diagnostics
+        env:
+          BARK_WEBHOOK: ${{ secrets.BARK_WEBHOOK }}
         run: |
           python3 scripts/seo_refresh.py
 
@@ -62,8 +64,10 @@ jobs:
             cat << 'EOF' > release_notes.md
           ### 🚀 最新 Just My Socks 官方优惠码与网络线路状态
 
+          - **官方直达主通道**：[点击前往 Just My Socks 官方商城](https://justmysocks.net/members/aff.php?aff=24082)
+          - **国内免翻直达镜像**：[justmysocks6.net 安全入口](https://justmysocks6.net/members/aff.php?aff=24082)
           - **官方最新专属优惠码**：`JMS9272283`（立减 **5.2% 永久循环折扣**，首购与续费全网通用）；
-          - **全网最高性价比首选**：JMS LA 500 (三网 CN2 GIA / 联通 9929 顶级双程直连，2.5Gbps 超大带宽，支持支付宝)；
+          - **全网最高性价比首选**：[JMS LA 500](https://justmysocks.net/members/aff.php?aff=24082&pid=2) (三网 CN2 GIA / 联通 9929 顶级双程直连，2.5Gbps 超大带宽，支持支付宝)；
           - **全机房自动秒切 IP**：搬瓦工后台 7×24 秒级探活，被阻断自动秒分配全新可用 IP；
           - **原生支持海外 AI**：OpenAI / Claude.ai 原生解锁不报 403；
           - **完整购买教程与全平台客户端配置指南**：https://justmysocks-guide.github.io/justmysocks/

@@ -1,7 +1,7 @@
 ---
 layout: default
-title: "Just My Socks Clash Verge 与小火箭订阅配置教程 (2026最新分流规则)"
-description: "【2026实战指南】Just My Socks (JMS) 官方订阅在 Clash Verge Rev、Mihomo、Shadowrocket（小火箭）与 Sing-box 客户端的一键导入与自动规则分流教程，附专属 5.2% 循环优惠码 JMS9272283。"
+title: "Just My Socks Clash Verge 与小火箭订阅配置教程 (2027最新分流规则)"
+description: "【2027实战指南】Just My Socks (JMS) 官方订阅在 Clash Verge Rev、Mihomo、Shadowrocket（小火箭）与 Sing-box 客户端的一键导入与自动规则分流教程，附专属 5.2% 循环优惠码 JMS9272283。"
 lang: zh-CN
 ---
 
@@ -15,7 +15,7 @@ lang: zh-CN
   <a href="../"><img src="https://img.shields.io/badge/Main%20Guide-JMS%20Guide-blue.svg?style=flat-square" alt="Main Guide" /></a>
   <a href="../chatgpt-claude/"><img src="https://img.shields.io/badge/AI%20Guide-ChatGPT%20%26%20Claude-purple.svg?style=flat-square" alt="AI Guide" /></a>
   <a href="https://github.com/justmysocks-guide/justmysocks"><img src="https://img.shields.io/badge/GitHub-Source%20Repository-181717.svg?style=flat-square&logo=github" alt="GitHub Repository" /></a>
-  <img src="https://img.shields.io/badge/Promo%20Code-JMS9272283%20(5.2%25%20OFF)-red.svg?style=flat-square" alt="Just My Socks Promo Code" />
+  <a href="https://justmysocks.net/members/aff.php?aff=24082" target="_blank" rel="nofollow sponsored noopener noreferrer"><img src="https://img.shields.io/badge/Promo%20Code-JMS9272283%20(5.2%25%20OFF)-red.svg?style=flat-square" alt="Just My Socks Promo Code" /></a>
   <img src="https://img.shields.io/badge/Protocol-Clash%20Meta%20%2F%20Mihomo-green.svg?style=flat-square" alt="Clash Meta" />
 </p>
 
@@ -29,7 +29,7 @@ lang: zh-CN
 
 <!-- 顶部优惠码与主站导航快捷条 -->
 <div class="coupon-box" style="margin: 20px 0 24px 0; padding: 18px 16px;">
-  <span class="coupon-tag">🔥 2026 官方全网唯一永久循环有效折扣码</span>
+  <span class="coupon-tag">🔥 2027 官方全网唯一永久循环有效折扣码</span>
   <div style="margin: 6px 0 10px 0;">
     <span class="coupon-code-val" style="font-size: 24px;">JMS9272283</span>
   </div>
@@ -42,7 +42,7 @@ lang: zh-CN
 </div>
 
 ---
-# Just My Socks Clash Verge 与小火箭订阅配置教程 (2026 最新规范)
+# Just My Socks Clash Verge 与小火箭订阅配置教程 (2027 最新规范)
 
 > 💡 **核心提示**：本指南专为使用 **Clash Verge Rev**（Windows / macOS / Linux）、**Shadowrocket**（iOS 小火箭）、**Sing-box / Clash Meta**（Android）的用户编写。手把手指导如何从搬瓦工 Just My Socks 官方后台提取原生订阅链接，实现**开箱即用、国内直连、海外加速、自动测速选优、ChatGPT / Claude 原生分流**的最佳配置。
 
@@ -50,7 +50,7 @@ lang: zh-CN
 
 ## 📌 快速导航与文章目录
 
-1. [一、为什么 2026 年强烈推荐使用 Clash Verge Rev？](#一为什么-2026-年强烈推荐使用-clash-verge-rev)
+1. [一、为什么 2027 年强烈推荐使用 Clash Verge Rev？](#一为什么-2027-年强烈推荐使用-clash-verge-rev)
 2. [二、从 Just My Socks 后台获取原生 Clash 订阅链接（免转换防泄露）](#二从-just-my-socks-后台获取原生-clash-订阅链接免转换防泄露)
 3. [三、Clash Verge Rev 电脑端导入与配置实战（Windows & Mac）](#三clash-verge-rev-电脑端导入与配置实战windows--mac)
 4. [四、线路进阶：为什么必须首选 s3 / s4 (CN2 GIA / 9929) 专线？](#四线路进阶为什么必须首选-s3--s4-cn2-gia--9929-专线)
@@ -60,7 +60,7 @@ lang: zh-CN
 
 ---
 
-## 一、为什么 2026 年强烈推荐使用 Clash Verge Rev？
+## 一、为什么 2027 年强烈推荐使用 Clash Verge Rev？
 
 早期很多人习惯使用 `Clash for Windows`（CFW）。但在 2023 年底 CFW 作者停更后，旧版内核存在安全漏洞且不支持现代的 VLESS / Trojan 新特性。
 
@@ -195,7 +195,7 @@ Just My Socks 洛杉矶方案（JMS LA 500 / LA 1000）每个套餐都提供 **5
 </div>
 
 <p align="center" style="margin-top: 24px;">
-  <a href="../" style="font-size: 15px; font-weight: 600; color: #1a73e8;">👉 返回 Just My Socks 2026 完整购买选型与机房评测主指南</a>
+  <a href="../" style="font-size: 15px; font-weight: 600; color: #1a73e8;">👉 返回 Just My Socks 2027 完整购买选型与机房评测主指南</a>
 </p>
 
 <!-- 浮动优惠条与快捷复制逻辑 -->

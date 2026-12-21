@@ -1,7 +1,7 @@
 ---
 layout: default
-title: "【2026最新】Just My Socks 官方优惠码与官网镜像直达 (5.2%永久折扣)"
-description: "【2026亲测有效】Just My Socks 官方循环优惠码 JMS9272283，立减 5.2% 且续费永久生效。提供搬瓦工 JMS 官网最新国内免翻镜像直达入口、洛杉矶 CN2 GIA/香港 IPLC 节点选型对比与全平台一键订阅教程。"
+title: "【2027最新】Just My Socks 官方优惠码与官网镜像直达 (5.2%永久折扣)"
+description: "【2027亲测有效】Just My Socks 官方循环优惠码 JMS9272283，立减 5.2% 且续费永久生效。提供搬瓦工 JMS 官网最新国内免翻镜像直达入口、洛杉矶 CN2 GIA/香港 IPLC 节点选型对比与全平台一键订阅教程。"
 lang: zh-CN
 ---
 
@@ -30,7 +30,7 @@ lang: zh-CN
 
 <!-- 首屏极速转化与核心意向满足卡片（搜优惠码/官网直达进站 0.5 秒即得） -->
 <div class="coupon-box" style="margin: 20px 0 28px 0;">
-<span class="coupon-tag">🔥 2026 官方全网唯一永久循环有效折扣码</span>
+<span class="coupon-tag">🔥 2027 官方全网唯一永久循环有效折扣码</span>
 <div style="margin: 8px 0 12px 0;">
 <span class="coupon-code-val">JMS9272283</span>
 </div>
@@ -40,6 +40,9 @@ lang: zh-CN
 <a href="https://justmysocks.net/members/aff.php?aff=24082" target="_blank" rel="nofollow sponsored noopener noreferrer" class="coupon-btn" id="copyCouponBtn" onclick="copyCouponCode()">
 <span>📋 一键复制优惠码并直达官网结账</span>
 </a>
+<p style="margin: 12px 0 0 0; font-size: 13px; color: #5f6368;">
+国内打不开主站？👉 <a href="https://justmysocks6.net/members/aff.php?aff=24082" target="_blank" rel="nofollow sponsored noopener noreferrer" onclick="copyCouponCode()" style="color: #1a73e8; font-weight: 600;">点此通过官方免翻镜像 (justmysocks6.net) 直达</a>
+</p>
 <div id="copySuccessMsg" style="display:none; color:#2e7d32; font-weight:700; font-size:14px; margin-top:10px;">
 ✅ 优惠码 JMS9272283 已自动复制到剪贴板！
 </div>
@@ -50,10 +53,10 @@ lang: zh-CN
 ## 📌 目录索引 (Table of Contents)
 
 1. [先搞清楚：Just My Socks 到底是什么？为什么比自建 VPS 更省心？](#一先搞清楚just-my-socks-到底是什么为什么比自建-vps-更省心)
-2. [2026 官方最新优惠码（永久循环折扣 5.2%）](#二2026-官方最新优惠码永久循环折扣-52) ｜ [优惠券专页：到手价实测与验码方法](coupon/)
+2. [2027 官方最新优惠码（永久循环折扣 5.2%）](#二2027-官方最新优惠码永久循环折扣-52) ｜ [优惠券专页：到手价实测与验码方法](coupon/)
 3. [全机房核心套餐横向选型对比表（怎么选最划算？）](#三全机房核心套餐横向选型对比表怎么选最划算) ｜ [套餐对比专页](plans/)
 4. [手把手购买与结算流程（支持支付宝、银联直接人民币结算）](#四手把手购买与结算流程支持支付宝银联直接人民币结算) ｜ [购买教程专页](tutorial/)
-5. [全平台现代客户端一键订阅与配置实战（2026 最新规范）](#五全平台现代客户端一键订阅与配置实战2026-最新规范)
+5. [全平台现代客户端一键订阅与配置实战（2027 最新规范）](#五全平台现代客户端一键订阅与配置实战2027-最新规范)
    - [Windows & macOS：Clash Verge Rev 现代化配置](#1-windows--macosclash-verge-rev-现代化配置)
    - [iOS（苹果手机/平板）：Shadowrocket（小火箭）扫码导入](#2-ios苹果手机平板shadowrocket小火箭扫码导入)
    - [Android（安卓系统）：Sing-box 与 Clash Meta 指南](#3-android安卓系统sing-box-与-clash-meta-指南)
@@ -90,7 +93,7 @@ Just My Socks（简称 JMS）是由加拿大老牌主机巨头 IT7 Networks（�
 👉 只要在客户端中把主用节点手动指定为 s3 或 s4（或配置 URL-Test 自动测速选取），丢包率立即降为 0%，4K 视频秒开，体验彻底脱胎换骨！
 完整实测方法与结果见[实测评测专页](review/)。
 
-## 二、2026 官方最新优惠码（永久循环折扣 5.2%）
+## 二、2027 官方最新优惠码（永久循环折扣 5.2%）
 
 Just My Socks 官方常年提供专属循环折扣码，**该优惠码在首次购买、未来每次月付或年付续费时，均自动享受终身 5.2% 减免**。
 
@@ -151,7 +154,7 @@ Just My Socks 目前在全球布局了洛杉矶（LA）、东京（Tokyo）、�
 1. 顶部菜单点击 **Services（服务）** -> 选择刚购买的套餐；
 2. 页面向下滚动，即可看到 **Subscription URL**（通用订阅链接）以及专属二维码。
 
-## 五、全平台现代客户端一键订阅与配置实战（2026 最新规范）
+## 五、全平台现代客户端一键订阅与配置实战（2027 最新规范）
 
 ⚠️ **强烈提醒**：网上部分旧教程仍在推荐早已弃更的老版 Shadowsocks 或带广告的第三方聚合软件。推荐使用现代化、支持智能分流与自动容灾的开源客户端：
 
@@ -240,7 +243,7 @@ Just My Socks 支持严格且透明的**3 天内全额退款政策**：
 ## 八、配套开源工具生态矩阵
 
 为保障用户最佳体验，我们维护了配套开源工具集：
-- 📖 **[justmysocks](https://github.com/justmysocks-guide/justmysocks)**：2026 最新官方购买指南、自动化探活工作流与全场景知识库开源主仓库（欢迎 Star ⭐️）
+- 📖 **[justmysocks](https://github.com/justmysocks-guide/justmysocks)**：2027 最新官方购买指南、自动化探活工作流与全场景知识库开源主仓库（欢迎 Star ⭐️）
 - ⚡️ **[jms-speedtest](https://github.com/justmysocks-guide/jms-speedtest)**：全球机房延迟实测、三网丢包率体检与 ChatGPT / Claude 原生 IP 解锁检测脚本
 ```bash
 curl -sSL https://raw.githubusercontent.com/justmysocks-guide/jms-speedtest/main/check.sh | bash

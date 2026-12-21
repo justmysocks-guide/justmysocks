@@ -1,7 +1,9 @@
 # justmysocks-guide/justmysocks — 指南站源码与文档仓库
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/justmysocks-guide/.github/main/assets/logo.png" width="120" height="120" alt="Just My Socks Guide Logo" />
+  <a href="https://justmysocks.net/members/aff.php?aff=24082" target="_blank" rel="nofollow sponsored noopener noreferrer">
+    <img src="https://raw.githubusercontent.com/justmysocks-guide/.github/main/assets/logo.png" width="120" height="120" alt="Just My Socks Guide Logo" />
+  </a>
 </p>
 
 <p align="center">
@@ -9,6 +11,19 @@
   <a href="https://github.com/justmysocks-guide/justmysocks/stargazers"><img src="https://img.shields.io/github/stars/justmysocks-guide/justmysocks?style=flat-square" alt="GitHub Stars" /></a>
   <a href="https://justmysocks-guide.github.io/justmysocks/coupon/"><img src="https://img.shields.io/badge/Promo%20Code-JMS9272283%20(5.2%25%20OFF)-red.svg?style=flat-square" alt="Just My Socks Promo Code" /></a>
 </p>
+
+<p align="center">
+  <a href="https://justmysocks.net/members/aff.php?aff=24082" target="_blank" rel="nofollow sponsored noopener noreferrer">
+    <img src="https://img.shields.io/badge/%F0%9F%9A%80_%E7%AB%8B%E5%8D%B3%E5%89%8D%E5%BE%80_Just_My_Socks_%E5%AE%98%E7%BD%91_(5.2%25_%E6%B0%B8%E4%B9%85%E6%8A%98%E6%89%A3)-2e7d32?style=for-the-badge" alt="立即前往 Just My Socks 官网" />
+  </a>
+  <a href="https://justmysocks6.net/members/aff.php?aff=24082" target="_blank" rel="nofollow sponsored noopener noreferrer">
+    <img src="https://img.shields.io/badge/%F0%9F%8C%90_%E5%9B%BD%E5%86%85%E5%85%8D%E7%BF%BB%E7%9B%B4%E8%BE%BE%E9%95%9C%E5%83%8F_(justmysocks6.net)-1a73e8?style=for-the-badge" alt="国内免翻直达镜像" />
+  </a>
+</p>
+
+> [!IMPORTANT]
+> **2027 快速选购与永久循环优惠码**：结账填写 `JMS9272283` 立减 **5.2%**（首购与续费终身有效，支持支付宝 / 银联 / PayPal）。  
+> 👉 [官方主通道直达](https://justmysocks.net/members/aff.php?aff=24082) ｜ [国内免翻镜像直达 (justmysocks6.net)](https://justmysocks6.net/members/aff.php?aff=24082) ｜ [查到手价与验码教程](https://justmysocks-guide.github.io/justmysocks/coupon/)
 
 <!-- AUTO_FRESHNESS_START -->
 > 🕒 **自动化有效性巡检报告（最后核验：2026年12月20日）**：
@@ -46,6 +61,7 @@
 
 ## 更新日志
 
+- **2026-12-21**：升级仓库首页双通道直达入口（新增国内免翻镜像 `justmysocks6.net`），全站标题与配置同步布局 2027 年。
 - **2026-11-15**：新增实测评测页 `/review/`，方法公开、结果以实测日期为准；组织主页 README 瘦身为导航枢纽，消除站内蚕食。
 - **2026-10-24**：新增英文页 `/en/`；组织 FAQ 问答扩充至 8 篇（新增订阅安全、流量说明、官网辨别、客户端选择、合用拼车）。
 - **2026-10-24**：新增套餐对比页 `/plans/`，价格只收录多来源核对一致的条目。

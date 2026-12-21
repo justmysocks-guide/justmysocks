@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Just My Socks 购买教程（2026）：从选套餐到拿订阅链接，一次走通"
+title: "Just My Socks 购买教程（2027）：从选套餐到拿订阅链接，一次走通"
 description: "第一次买 Just My Socks 照这篇走：先按用途选对套餐（多数人 LA 500 就够），再注册下单、用优惠码、支付宝付款，最后三分钟在后台找到订阅链接导入客户端。附新手最容易买错、付错、找不到订阅的几个坑。"
 lang: zh-CN
 ---

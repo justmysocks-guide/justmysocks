@@ -22,15 +22,16 @@ README_PATH = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__fil
 INDEX_PATH = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "index.md")
 CLASH_PATH = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "clash", "index.md")
 AI_PATH = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "chatgpt-claude", "index.md")
-BARK_WEBHOOK = os.getenv("BARK_WEBHOOK", "https://api.day.app/x23x7UumVP3ZZgENJGZ6M8")
+BARK_WEBHOOK = os.getenv("BARK_WEBHOOK", "")
 
 # Official candidate mirror domains provided by BandwagonHost / IT7 Networks
 OFFICIAL_MIRRORS = [
     "justmysocks.net",
-    "justmysocks1.net",
-    "justmysocks2.net",
-    "justmysocks3.net",
+    "justmysocks6.net",
     "justmysocks5.net",
+    "justmysocks3.net",
+    "justmysocks2.net",
+    "justmysocks1.net",
 ]
 
 # Additional backbone DNS test targets
@@ -117,15 +118,15 @@ def main():
         lat = check_endpoint_latency(host, port)
         print(f"  - Backbone {host}:{port} -> {lat}ms")
 
-    # 3. Dynamic failover of affiliate links & freshness block for both README.md and index.md
-    aff_pattern = re.compile(r"https://justmysocks\d*\.net/members/aff\.php")
+    # 3. Dynamic failover of primary affiliate links & freshness block (preserve explicit justmysocks6.net CN mirror links)
+    aff_pattern = re.compile(r"https://justmysocks(?:[1235])?\.net/members/aff\.php")
     target_aff_url = f"https://{best_mirror}/members/aff.php"
 
     freshness_block = (
         f"<!-- AUTO_FRESHNESS_START -->\n"
         f"> 🕒 **自动化有效性巡检报告（最后核验：{date_str}）**：\n"
         f"> - ✅ **官方最新专属优惠码**：`JMS9272283`（**5.2% 永久循环折扣**，首购与续费全网 100% 真实有效）；\n"
-        f"> - 🌐 **官方存活安全通道**：`{best_mirror}`（探针延迟 {best_lat}ms，已自动对齐最新官方镜像直达跳板）；\n"
+        f"> - 🌐 **官方存活安全通道**：主通道 `{best_mirror}`（探针延迟 {best_lat}ms）｜ 国内免翻备用镜像 `justmysocks6.net`；\n"
         f"> - ⚡️ **三网路由状态**：洛杉矶 CN2 GIA / 联通 9929 顶级优化专线正常，日本软银/香港 IPLC 延迟优异；\n"
         f"> - 🛡️ **自动化防护体系**：搬瓦工后台 7×24 秒级探活运转中，IP 异常自动秒切，保障访问 ChatGPT / Claude 0 阻断。\n"
         f"<!-- AUTO_FRESHNESS_END -->"

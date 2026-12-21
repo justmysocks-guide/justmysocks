@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Just My Socks 怎么样？2026 实测：速度、稳定与 AI 解锁"
+title: "Just My Socks 怎么样？实测：速度、稳定与 AI 解锁 (2027 持续更新)"
 description: "Just My Socks 到底好不好用？这篇只写能验证的东西：它是谁家的服务、套餐与退款规则、以及用 jms-speedtest 一键脚本分三档节点实测的方法与结果。数字以表内实测日期为准，没测过的先空着，不编。"
 lang: zh-CN
 ---

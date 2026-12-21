@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Just My Socks: Plans, Promo Code and Setup Guide (2026)"
+title: "Just My Socks: Plans, Promo Code and Setup Guide (2027)"
 description: "Just My Socks (JMS) is BandwagonHost's managed proxy service with CN2 GIA routes and automatic IP rotation. Plans from $5.88/mo, the working promo code JMS9272283 takes 5.2% off every renewal, and setup takes one subscription link."
 lang: en
 ---
