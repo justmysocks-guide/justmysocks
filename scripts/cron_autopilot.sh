@@ -18,9 +18,9 @@ git pull --rebase origin main >> "$LOG_FILE" 2>&1 || true
 python3 "$REPO_DIR/scripts/seo_refresh.py" >> "$LOG_FILE" 2>&1
 
 # Check if tracked markdown files have modified content
-if ! git diff --quiet README.md index.md clash/index.md chatgpt-claude/index.md; then
+if ! git diff --quiet README.md index.md clash/index.md chatgpt-claude/index.md mirror/index.md vs/index.md shadowrocket/index.md; then
     echo "[*] Freshness updates detected, committing and pushing..." >> "$LOG_FILE"
-    git add README.md index.md clash/index.md chatgpt-claude/index.md
+    git add README.md index.md clash/index.md chatgpt-claude/index.md mirror/index.md vs/index.md shadowrocket/index.md
     git commit -m "chore(seo): automated monthly freshness & node status refresh [skip ci]" >> "$LOG_FILE" 2>&1
     git push origin main >> "$LOG_FILE" 2>&1
     echo "[+] Successfully pushed SEO freshness update to GitHub." >> "$LOG_FILE"

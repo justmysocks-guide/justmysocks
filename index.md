@@ -52,11 +52,11 @@ lang: zh-CN
 >
 ## 📌 目录索引 (Table of Contents)
 
-1. [先搞清楚：Just My Socks 到底是什么？为什么比自建 VPS 更省心？](#一先搞清楚just-my-socks-到底是什么为什么比自建-vps-更省心)
+1. [先搞清楚：Just My Socks 到底是什么？为什么比自建 VPS 更省心？](#一先搞清楚just-my-socks-到底是什么为什么比自建-vps-更省心) ｜ [对比机场与自建 VPS](vs/)
 2. [2027 官方最新优惠码（永久循环折扣 5.2%）](#二2027-官方最新优惠码永久循环折扣-52) ｜ [优惠券专页：到手价实测与验码方法](coupon/)
 3. [全机房核心套餐横向选型对比表（怎么选最划算？）](#三全机房核心套餐横向选型对比表怎么选最划算) ｜ [套餐对比专页](plans/)
-4. [手把手购买与结算流程（支持支付宝、银联直接人民币结算）](#四手把手购买与结算流程支持支付宝银联直接人民币结算) ｜ [购买教程专页](tutorial/)
-5. [全平台现代客户端一键订阅与配置实战（2027 最新规范）](#五全平台现代客户端一键订阅与配置实战2027-最新规范)
+4. [手把手购买与结算流程（支持支付宝、银联直接人民币结算）](#四手把手购买与结算流程支持支付宝银联直接人民币结算) ｜ [购买教程专页](tutorial/) ｜ [官网打不开镜像急救](mirror/)
+5. [全平台现代客户端一键订阅与配置实战（2027 最新规范）](#五全平台现代客户端一键订阅与配置实战2027-最新规范) ｜ [Clash Verge 专页](clash/) ｜ [小火箭 Shadowrocket 专页](shadowrocket/)
    - [Windows & macOS：Clash Verge Rev 现代化配置](#1-windows--macosclash-verge-rev-现代化配置)
    - [iOS（苹果手机/平板）：Shadowrocket（小火箭）扫码导入](#2-ios苹果手机平板shadowrocket小火箭扫码导入)
    - [Android（安卓系统）：Sing-box 与 Clash Meta 指南](#3-android安卓系统sing-box-与-clash-meta-指南)
@@ -128,6 +128,7 @@ Just My Socks 目前在全球布局了洛杉矶（LA）、东京（Tokyo）、�
 | JMS LA 1000 | 洛杉矶 CN2 GIA 高速冗余 | 5 Gbps | 1000 GB | 无限制 | $9.88 / 月 $98.88 / 年 | 【高带宽多设备首选】 大流量重度用户、外贸团队多人共享办公无压力。 | [🚀 立即选购](https://justmysocks.net/members/aff.php?aff=24082&pid=2) |
 | JMS Tokyo 100 | 日本东京优质软银专线 极低物理延迟 (40~70ms) | 100 Mbps | 100 GB | 3 台 | $29.99 / 月 $299.99 / 年 | 【游戏与低延迟敏感型】 沿海地区极速体验，外贸实时沟通、外服游戏推荐。 | [🚀 立即选购](https://justmysocks.net/members/aff.php?aff=24082&pid=3) |
 | JMS Tokyo 500 | 日本软银优质大带宽 | 200 Mbps | 500 GB | 5 台 | $34.99 / 月 $349.99 / 年 | 【日本节点重度商业户】 大流量兼顾低延迟首选。 | [🚀 立即选购](https://justmysocks.net/members/aff.php?aff=24082&pid=4) |
+| JMS HK CMI+NTT 500 | 香港优化 CMI+NTT 低延迟直连 | 1 Gbps | 500 GB | 5 台 | $8.99 / 月 | 【高性价比香港首选】 想要香港低延迟、预算又不想花到 $34.50 的最佳折中方案。 | [🚀 立即选购](https://justmysocks.net/members/aff.php?aff=24082) |
 | JMS HK 100 | 香港优质 GIA / IPLC 极速直连 全国延迟 20~40ms | 100 Mbps | 100 GB | 3 台 | $34.50 / 月 $345.00 / 年 | 【高端企业商务专线】 媲美内地专线的极致低延迟体验，商务应急首选。 | [🚀 立即选购](https://justmysocks.net/members/aff.php?aff=24082&pid=5) |
 | JMS London 500 | 欧洲伦敦移动 CMI 优质线路 | 2.5 Gbps | 500 GB | 5 台 | $5.88 / 月 $58.88 / 年 | 【欧洲业务专属】 适合英国/欧洲跨境电商运营、海外合规业务等。 | [🚀 立即选购](https://justmysocks.net/members/aff.php?aff=24082&pid=6) |
 
@@ -221,9 +222,9 @@ JMS 洛杉矶方案通常包含 5 条不同路由的线路配置：
 
 ### Q3：购买后如果不满意，怎么申请全额退款？
 
-Just My Socks 支持严格且透明的**3 天内全额退款政策**：
+Just My Socks 支持严格且透明的**7 天内全额退款政策**：
 - **退款条件**：
-  1. 账号注册在 3 天之内；
+  1. 账号注册在 7 天之内；
   2. 方案使用流量不超过总额度的 10%；
   3. 历史未发生过恶意争议或退款滥用。
 - **退款申请步骤**：登录后台 -> 点击左侧菜单 **Billing（账单服务）** -> 选择该账单 -> 提交工单（Support Ticket）选择 Request Refund，系统审核符合条件后款项将原路退回至支付宝/付款账户。
@@ -256,7 +257,7 @@ curl -sSL https://raw.githubusercontent.com/justmysocks-guide/jms-speedtest/main
 
 👉 **[点击前往 Just My Socks 官方安全直达通道选购](https://justmysocks.net/members/aff.php?aff=24082)**
 
-👉 **[查看 GitHub 开源仓库与自动化脚本](https://github.com/justmysocks-guide/justmysocks)** ｜ **[Clash 订阅配置指南](./clash/)** ｜ **[ChatGPT & Claude 防封实战](./chatgpt-claude/)**
+👉 **[查看 GitHub 开源仓库与自动化脚本](https://github.com/justmysocks-guide/justmysocks)** ｜ **[官网打不开镜像急救](./mirror/)** ｜ **[对比机场/VPS](./vs/)** ｜ **[Clash 订阅配置指南](./clash/)** ｜ **[小火箭教程](./shadowrocket/)** ｜ **[ChatGPT & Claude 防封实战](./chatgpt-claude/)**
 
 *（结账请填入官方永久优惠码：`JMS9272283` 享受折上折）*
 

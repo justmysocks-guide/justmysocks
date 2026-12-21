@@ -22,8 +22,8 @@
 </p>
 
 > [!IMPORTANT]
-> **2027 快速选购与永久循环优惠码**：结账填写 `JMS9272283` 立减 **5.2%**（首购与续费终身有效，支持支付宝 / 银联 / PayPal）。  
-> 👉 [官方主通道直达](https://justmysocks.net/members/aff.php?aff=24082) ｜ [国内免翻镜像直达 (justmysocks6.net)](https://justmysocks6.net/members/aff.php?aff=24082) ｜ [查到手价与验码教程](https://justmysocks-guide.github.io/justmysocks/coupon/)
+> **2027 快速选购与永久循环优惠码**：结账填写 `JMS9272283` 立减 **5.2%**（首购与续费终身有效，支持支付宝 / 银联 / PayPal，新账号 7 天内支持退款）。  
+> 👉 [官方主通道直达](https://justmysocks.net/members/aff.php?aff=24082) ｜ [国内免翻镜像直达 (justmysocks6.net)](https://justmysocks6.net/members/aff.php?aff=24082) ｜ [官网打不开镜像急救](https://justmysocks-guide.github.io/justmysocks/mirror/) ｜ [查到手价与验码教程](https://justmysocks-guide.github.io/justmysocks/coupon/)
 
 <!-- AUTO_FRESHNESS_START -->
 > 🕒 **自动化有效性巡检报告（最后核验：2026年12月21日）**：
@@ -55,13 +55,16 @@
 | `tutorial/index.md` | [购买教程](https://justmysocks-guide.github.io/justmysocks/tutorial/) | 从选套餐、填码、付款到导入订阅的完整流程 |
 | `plans/index.md` | [套餐对比](https://justmysocks-guide.github.io/justmysocks/plans/) | 各机房套餐的价格、流量与设备数对比 |
 | `en/index.md` | [English Guide](https://justmysocks-guide.github.io/justmysocks/en/) | Plans, promo code and setup guide in English |
-| `clash/` | [Clash 教程](https://justmysocks-guide.github.io/justmysocks/clash/) | 订阅导入与 s3 / s4 线路切换 |
+| `mirror/index.md` | [镜像急救页](https://justmysocks-guide.github.io/justmysocks/mirror/) | JustMySocks 官网打不开时的最新国内免翻镜像与防钓鱼辨别 |
+| `vs/index.md` | [对比决策页](https://justmysocks-guide.github.io/justmysocks/vs/) | JustMySocks vs 机场 / 自建 VPS / 商业 VPN 客观对比 |
+| `clash/` | [Clash 教程](https://justmysocks-guide.github.io/justmysocks/clash/) | JustMySocks Clash Verge 订阅导入、VLESS-Reality 与 s3/s4/s801 排障 |
+| `shadowrocket/` | [小火箭教程](https://justmysocks-guide.github.io/justmysocks/shadowrocket/) | iOS Shadowrocket（小火箭）与 Android Sing-box 移动端导入指南 |
 | `chatgpt-claude/` | [AI 解锁说明](https://justmysocks-guide.github.io/justmysocks/chatgpt-claude/) | ChatGPT / Claude 403 的成因与处理 |
 | `review/index.md` | [实测评测](https://justmysocks-guide.github.io/justmysocks/review/) | 速度、稳定与 AI 解锁的分档实测方法与结果 |
 
 ## 更新日志
 
-- **2026-12-21**：升级仓库首页双通道直达入口（新增国内免翻镜像 `justmysocks6.net`），全站标题与配置同步布局 2027 年。
+- **2026-12-21**：新增 `/mirror/`（官网打不开免翻镜像急救）、`/vs/`（对比机场与自建 VPS）、`/shadowrocket/`（iOS 小火箭与 Sing-box 教程）三页；升级 `/clash/` 补齐 VLESS-Reality / s801 排查；全站切 2027 并按官方最新条款同步 7 天退款说明。
 - **2026-11-15**：新增实测评测页 `/review/`，方法公开、结果以实测日期为准；组织主页 README 瘦身为导航枢纽，消除站内蚕食。
 - **2026-10-24**：新增英文页 `/en/`；组织 FAQ 问答扩充至 8 篇（新增订阅安全、流量说明、官网辨别、客户端选择、合用拼车）。
 - **2026-10-24**：新增套餐对比页 `/plans/`，价格只收录多来源核对一致的条目。

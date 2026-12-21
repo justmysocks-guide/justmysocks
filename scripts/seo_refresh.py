@@ -18,10 +18,14 @@ import time
 import urllib.parse
 import urllib.request
 
-README_PATH = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "README.md")
-INDEX_PATH = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "index.md")
-CLASH_PATH = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "clash", "index.md")
-AI_PATH = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "chatgpt-claude", "index.md")
+REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+README_PATH = os.path.join(REPO_ROOT, "README.md")
+INDEX_PATH = os.path.join(REPO_ROOT, "index.md")
+CLASH_PATH = os.path.join(REPO_ROOT, "clash", "index.md")
+AI_PATH = os.path.join(REPO_ROOT, "chatgpt-claude", "index.md")
+MIRROR_PATH = os.path.join(REPO_ROOT, "mirror", "index.md")
+VS_PATH = os.path.join(REPO_ROOT, "vs", "index.md")
+SHADOWROCKET_PATH = os.path.join(REPO_ROOT, "shadowrocket", "index.md")
 BARK_WEBHOOK = os.getenv("BARK_WEBHOOK", "")
 
 # Official candidate mirror domains provided by BandwagonHost / IT7 Networks
@@ -135,7 +139,7 @@ def main():
     pattern = re.compile(r"<!-- AUTO_FRESHNESS_START -->.*?<!-- AUTO_FRESHNESS_END -->", re.DOTALL)
     any_changed = False
 
-    for target_path in [README_PATH, INDEX_PATH, CLASH_PATH, AI_PATH]:
+    for target_path in [README_PATH, INDEX_PATH, CLASH_PATH, AI_PATH, MIRROR_PATH, VS_PATH, SHADOWROCKET_PATH]:
         if not os.path.exists(target_path):
             continue
         with open(target_path, "r", encoding="utf-8") as f:

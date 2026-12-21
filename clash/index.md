@@ -1,7 +1,7 @@
 ---
 layout: default
-title: "Just My Socks Clash Verge 与小火箭订阅配置教程 (2027最新分流规则)"
-description: "【2027实战指南】Just My Socks (JMS) 官方订阅在 Clash Verge Rev、Mihomo、Shadowrocket（小火箭）与 Sing-box 客户端的一键导入与自动规则分流教程，附专属 5.2% 循环优惠码 JMS9272283。"
+title: "JustMySocks Clash Verge 订阅配置教程 (2027 最新 VLESS-Reality / Mihomo 规则)"
+description: "【2027实战指南】JustMySocks (Just My Socks) 官方原生 Mihomo YAML 订阅在 Clash Verge Rev、Clash Meta 与 Sing-box 的一键导入与分流教程，解决 s2/s3/s4/s5/s801 VLESS-Reality 节点全红连不上问题，附 5.2% 优惠码 JMS9272283。"
 lang: zh-CN
 ---
 
@@ -39,12 +39,15 @@ lang: zh-CN
   <a href="https://justmysocks.net/members/aff.php?aff=24082" target="_blank" rel="nofollow sponsored noopener noreferrer" class="coupon-btn" style="padding: 10px 22px; font-size: 15px;" onclick="copyCouponCode()">
     <span>📋 一键复制优惠码并前往官方选购</span>
   </a>
+  <p style="margin: 10px 0 0 0; font-size: 13px; color: #5f6368;">
+    国内打不开主站？👉 <a href="https://justmysocks6.net/members/aff.php?aff=24082" target="_blank" rel="nofollow sponsored noopener noreferrer" onclick="copyCouponCode()" style="color: #1a73e8; font-weight: 600;">通过国内免翻镜像 (justmysocks6.net) 登录后台</a> ｜ <a href="../mirror/" style="color: #5f6368;">镜像急救说明</a>
+  </p>
 </div>
 
 ---
-# Just My Socks Clash Verge 与小火箭订阅配置教程 (2027 最新规范)
+# JustMySocks Clash Verge 订阅配置教程 (2027 VLESS-Reality & Mihomo 最新规范)
 
-> 💡 **核心提示**：本指南专为使用 **Clash Verge Rev**（Windows / macOS / Linux）、**Shadowrocket**（iOS 小火箭）、**Sing-box / Clash Meta**（Android）的用户编写。手把手指导如何从搬瓦工 Just My Socks 官方后台提取原生订阅链接，实现**开箱即用、国内直连、海外加速、自动测速选优、ChatGPT / Claude 原生分流**的最佳配置。
+> 💡 **核心提示**：本指南专为使用 **Clash Verge Rev**（Windows / macOS / Linux）与 **Mihomo (Clash.Meta)** 内核客户端的 **JustMySocks** 用户编写。随着官方将 `s2 / s3 / s4 / s5 / s801` 节点全面升级至 **VLESS-Reality** 协议，旧版 Clash for Windows / ClashX 已无法正常连接。本文教你直接提取后台原生 **Mihomo YAML 订阅链接**，彻底解决节点全红、超时与分流问题。iOS 手机端请直接看独立教程 👉 **[JustMySocks 小火箭 (Shadowrocket) 配置指南](../shadowrocket/)**。
 
 ---
 
@@ -62,7 +65,7 @@ lang: zh-CN
 
 ## 一、为什么 2027 年强烈推荐使用 Clash Verge Rev？
 
-早期很多人习惯使用 `Clash for Windows`（CFW）。但在 2023 年底 CFW 作者停更后，旧版内核存在安全漏洞且不支持现代的 VLESS / Trojan 新特性。
+早期很多人习惯使用 `Clash for Windows`（CFW）或老版 `ClashX`。但在 2023 年底 CFW 停更后，旧版内核已经**完全不支持 JustMySocks 新升级的 VLESS-Reality 协议（`s2 / s3 / s4 / s5 / s801` 节点）**，继续使用旧客户端会出现节点全红、测速全超时的问题。
 
 **Clash Verge Rev** 是目前开源社区公认的完美继任者：
 - **开源安全**：完全开源，内置现代高性能 **Mihomo (Clash.Meta)** 核心；
@@ -81,12 +84,11 @@ lang: zh-CN
 **搬瓦工官方后台现已原生支持直接导出 Clash 格式！**
 
 ### 获取步骤：
-1. 打开 [Just My Socks 官方安全直达入口](https://justmysocks.net/members/aff.php?aff=24082) 登录用户后台；
+1. 打开 [JustMySocks 官方安全直达入口](https://justmysocks.net/members/aff.php?aff=24082) 登录用户后台（国内直连打不开请改用 [官方免翻镜像 justmysocks6.net](https://justmysocks6.net/members/aff.php?aff=24082)）；
 2. 点击顶部导航栏 **Services** -> **My Services**，点击进入你当前购买的套餐详情（Service Details）；
 3. 向下滚动到 **Subscription Details** 区域：
-   - 默认显示的可能为通用订阅链接（Universal Subscription URL）；
-   - 在旁边找到 **Clash** 或 **Clash / Meta** 格式选项；
-   - 点击 **Copy Clash URL**，即可复制专属于 Clash 客户端的专用订阅链接。
+   - 找到 **Mihomo / Clash.Meta YAML** 格式的原生订阅链接（不要再把通用链接贴去第三方转换站）；
+   - 点击 **Copy** 复制该 YAML 订阅链接，里面已自动包含最新 VLESS-Reality 参数以及 `JMS` / `JMS Auto` 预设策略组。
 
 ---
 
@@ -166,18 +168,22 @@ Just My Socks 洛杉矶方案（JMS LA 500 / LA 1000）每个套餐都提供 **5
 
 ## 七、常见报错排查与高频问答 (FAQ)
 
-### Q1：Clash 提示 "Download Profile failed" 或订阅更新超时？
-**答：** 这是由于国内局部网络对官方订阅域名解析受阻导致的。
-- **解决方式**：打开电脑热点或临时先开启客户端的直连代理后再点击下载；或者登录 JMS 后台获取备用镜像域名的订阅链接。
+### Q1：导入 Clash 后节点全红 / 测速超时 / `s801` 连不上怎么办？
+**答：** 90% 是因为你还在用停更的老版 Clash（如 Clash for Windows、ClashX），其内核不支持 JustMySocks 新迁移的 **VLESS-Reality** 协议。
+- **解决方式**：卸载旧客户端，换用最新版的 **Clash Verge Rev**（内置 Mihomo 核心），并在后台重新复制 **Mihomo / Clash.Meta YAML** 原生订阅链接导入即可恢复。
 
-### Q2：节点 IP 被阻断了怎么办？需要重新在 Clash 导入配置吗？
+### Q2：Clash 提示 "Download Profile failed" 或订阅更新超时？
+**答：** 这是由于国内局部网络对官方订阅域名解析受阻导致的。
+- **解决方式**：切手机热点或临时先开启可用节点后再点刷新；也可以参考 [JustMySocks 官网打不开与镜像急救指南](../mirror/) 通过 `justmysocks6.net` 登录后台核对最新订阅。
+
+### Q3：节点 IP 被阻断了怎么办？需要重新在 Clash 导入配置吗？
 **答：不需要重新配置！**  
 搬瓦工后台系统在检测到 IP 异常后会在数分钟内自动更换服务器 IP。你只需要在 Clash Verge Rev 的 **订阅（Profiles）** 界面，右键点击配置卡片选择 **刷新（Refresh）**，最新可用 IP 即刻自动同步到本地！
 
-### Q3：如何选购最划算的套餐？
+### Q4：如何选购最划算的套餐？
 对于绝大多数个人、科研工作者及小微工作室：
 - **首选爆款方案**：**JMS LA 500**（月付 $5.88 / 年付 $58.88，支持 5 台设备，三网 CN2 GIA 直连，2.5Gbps 超大带宽）；
-- 结账记得输入官方专属循环折扣码：`JMS9272283`（永久享受 5.2% 减免，续费终身有效）。
+- 结账记得输入官方专属循环折扣码：`JMS9272283`（永久享受 5.2% 减免，续费终身有效），新账号 7 天内流量未超 10% 支持全额退款。
 
 ---
 
